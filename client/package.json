@@ -22,10 +22,10 @@
     "@sveltejs/adapter-auto": "^8.0.0",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.1.1",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/svelte": "^5.4.2",
-    "@testing-library/user-event": "^14.6.8",
+    "@testing-library/user-event": "^14.6.15",
     "@vitest/coverage-v8": "^4.1.12",
     "autoprefixer": "^10.6.2",
     "clsx": "^2.1.1",
@@ -36,7 +36,7 @@
     "svelte": "^5.57.3",
     "svelte-check": "^4.7.8",
     "svelte-eslint-parser": "^1.10.1",
-    "tailwind-merge": "^3.7.0",
+    "tailwind-merge": "^3.7.3",
     "tailwind-variants": "^4.0.1",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^6.0.3",
@@ -46,11 +46,11 @@
   },
   "dependencies": {
     "@lucide/svelte": "^1.70.0",
-    "@skeletonlabs/skeleton": "^5.0.1",
-    "@skeletonlabs/skeleton-svelte": "^5.0.1",
+    "@skeletonlabs/skeleton": "^5.0.7",
+    "@skeletonlabs/skeleton-svelte": "^5.0.7",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/vite": "^4.3.5",
-    "svelte-dnd-action": "^0.9.80",
+    "svelte-dnd-action": "^0.9.82",
     "tailwindcss": "^4.3.5"
   }
 }
